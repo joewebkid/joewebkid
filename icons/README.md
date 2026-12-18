@@ -1,0 +1,1 @@
+Technology icons from [Devicon](https://github.com/devicons/devicon) ([MIT](LICENSE-devicon)). Bitcoin and YouTube marks from [Simple Icons](https://github.com/simple-icons/simple-icons). All trademarks belong to their respective owners.
