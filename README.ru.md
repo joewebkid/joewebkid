@@ -8,7 +8,7 @@
 
 <img src="icons/youtube.svg" width="18" alt=""> **[JokieWorks](https://www.youtube.com/@JokieWorks)** — прохожу игры и показываю, как делаю собственные игровые проекты.
 
-<img src="icons/youtube.svg" width="18" alt=""> **[Super Duper Emulator](https://www.youtube.com/@sdemul)** — отдельный канал об эмуляторе и запуске старых игр для iPhone и iPad.
+<img src="icons/youtube.svg" width="18" alt=""> **[Сайты и SEO с Дмитрием из NBM-IT](https://www.youtube.com/@dmitrii_nbmit)** — показываю, как мы делаем сайты, продвигаем их в поиске и решаем задачи клиентов.
 
 ## Семь скиллов для Codex
 

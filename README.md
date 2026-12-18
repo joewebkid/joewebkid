@@ -8,7 +8,7 @@ I’m a software developer, data engineer and entrepreneur. I build web services
 
 <img src="icons/youtube.svg" width="18" alt=""> **[JokieWorks](https://www.youtube.com/@JokieWorks)** — I play through games and share how I build my own game projects.
 
-<img src="icons/youtube.svg" width="18" alt=""> **[Super Duper Emulator](https://www.youtube.com/@sdemul)** — a dedicated channel about the emulator and running classic iPhone and iPad games.
+<img src="icons/youtube.svg" width="18" alt=""> **[Сайты и SEO с Дмитрием из NBM-IT](https://www.youtube.com/@dmitrii_nbmit)** — I share how we build websites at NBM-IT, improve search visibility and solve client problems. Videos in Russian.
 
 ## Seven skills for Codex
 
