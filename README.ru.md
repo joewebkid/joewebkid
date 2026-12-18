@@ -36,4 +36,4 @@
 
 ---
 
-[Мой сайт](https://joewebkid.github.io/) · [NBM-IT](https://nbmit.ru/) · [AI2Media](https://ai2media.ru/) · joewebkid[at]yandex.ru
+[Мой сайт](https://joewebkid.github.io/) · [NBM-IT](https://nbmit.ru/) · [AI2Media](https://ai2media.nbmit.ru/) · joewebkid[at]yandex.ru

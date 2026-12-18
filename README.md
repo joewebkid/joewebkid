@@ -36,4 +36,4 @@ These are tools I use in my own projects. Each repository includes setup instruc
 
 ---
 
-[Portfolio](https://joewebkid.github.io/) · [NBM-IT](https://nbmit.ru/) · [AI2Media](https://ai2media.ru/) · joewebkid[at]yandex.ru
+[Portfolio](https://joewebkid.github.io/) · [NBM-IT](https://nbmit.ru/) · [AI2Media](https://ai2media.nbmit.ru/) · joewebkid[at]yandex.ru
