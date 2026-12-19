@@ -10,9 +10,15 @@ I’m a software developer, data engineer and entrepreneur. I build web services
 
 <img src="icons/youtube.svg" width="18" alt=""> **[Сайты и SEO с Дмитрием из NBM-IT](https://www.youtube.com/@dmitrii_nbmit)** — I share how we build websites at NBM-IT, improve search visibility and solve client problems. Videos in Russian.
 
-## Seven skills for Codex
+## Ten skills for Codex
 
 These are tools I use in my own projects. Each repository includes setup instructions.
+
+[Pick skills with the shared installer](https://github.com/joewebkid/codex-skills) · Git, Codex CLI, Node.js 22.16+
+
+```sh
+npx github:joewebkid/codex-skills
+```
 
 | Skill | What you can do |
 | --- | --- |
@@ -22,7 +28,10 @@ These are tools I use in my own projects. Each repository includes setup instruc
 | [Blog Editor](https://github.com/joewebkid/blog-editor) | Compare topic ideas with the archive and decide which articles to update. |
 | [Local Browser](https://github.com/joewebkid/local-browser) | Run separate Chrome profiles through Playwright MCP on Windows. |
 | [Image Compression](https://github.com/joewebkid/image-compression) | Compress images locally on Windows while keeping the originals. |
-| [Codex Notify](https://github.com/joewebkid/codex-notify) | Send Telegram alerts through a compatible HTTPS service you provide. |
+| [Codex Notify](https://github.com/joewebkid/codex-notify) | Receive private Telegram alerts through your own bot. |
+| [UI Research](https://github.com/joewebkid/ui-research) | Compare interface patterns and turn findings into a design brief. |
+| [Voice Director](https://github.com/joewebkid/voice-director) | Produce and review Russian dialogue with local speech models. |
+| [Charlotka Game Testing](https://github.com/joewebkid/charlotka-game-testing) | Replay emulator tests and inspect screenshots and logs. |
 
 ## Tools and languages
 

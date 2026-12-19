@@ -10,9 +10,15 @@
 
 <img src="icons/youtube.svg" width="18" alt=""> **[Сайты и SEO с Дмитрием из NBM-IT](https://www.youtube.com/@dmitrii_nbmit)** — показываю, как мы делаем сайты, продвигаем их в поиске и решаем задачи клиентов.
 
-## Семь скиллов для Codex
+## Десять скиллов для Codex
 
 Здесь собрал инструменты, которые использую в своих проектах. В каждом репозитории есть инструкция по установке.
+
+[Выбрать скиллы в едином установщике](https://github.com/joewebkid/codex-skills/blob/main/README.ru.md) · Git, Codex CLI, Node.js 22.16+
+
+```sh
+npx github:joewebkid/codex-skills
+```
 
 | Скилл | Что можно сделать |
 | --- | --- |
@@ -22,7 +28,10 @@
 | [Blog Editor](https://github.com/joewebkid/blog-editor/blob/main/README.ru.md) | Сравнить темы с архивом блога и выбрать статьи для обновления. |
 | [Local Browser](https://github.com/joewebkid/local-browser/blob/main/README.ru.md) | Работать с несколькими профилями Chrome через Playwright MCP в Windows. |
 | [Image Compression](https://github.com/joewebkid/image-compression/blob/main/README.ru.md) | Сжать изображения локально в Windows и сохранить оригиналы. |
-| [Codex Notify](https://github.com/joewebkid/codex-notify/blob/main/README.ru.md) | Отправлять уведомления в Telegram через собственный совместимый HTTPS-сервис. |
+| [Codex Notify](https://github.com/joewebkid/codex-notify/blob/main/README.ru.md) | Получать уведомления в Telegram через своего бота. |
+| [UI Research](https://github.com/joewebkid/ui-research/blob/main/README.ru.md) | Сравнивать интерфейсы и готовить ТЗ с критериями приёмки. |
+| [Voice Director](https://github.com/joewebkid/voice-director/blob/main/README.ru.md) | Озвучивать и проверять русские диалоги локальными моделями. |
+| [Charlotka Game Testing](https://github.com/joewebkid/charlotka-game-testing/blob/main/README.ru.md) | Повторять тесты в эмуляторах и проверять скриншоты и логи. |
 
 ## Технологии
 
