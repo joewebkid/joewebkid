@@ -10,7 +10,7 @@ I’m a software developer, data engineer and entrepreneur. I build web services
 
 <img src="icons/youtube.svg" width="18" alt=""> **[Сайты и SEO с Дмитрием из NBM-IT](https://www.youtube.com/@dmitrii_nbmit)** — I share how we build websites at NBM-IT, improve search visibility and solve client problems. Videos in Russian.
 
-## Ten skills for Codex
+## Eleven skills for Codex
 
 These are tools I use in my own projects. Each repository includes setup instructions.
 
@@ -32,6 +32,7 @@ npx github:joewebkid/codex-skills
 | [UI Research](https://github.com/joewebkid/ui-research) | Compare interface patterns and turn findings into a design brief. |
 | [Voice Director](https://github.com/joewebkid/voice-director) | Produce and review Russian dialogue with local speech models. |
 | [Charlotka Game Testing](https://github.com/joewebkid/charlotka-game-testing) | Replay emulator tests and inspect screenshots and logs. |
+| [Shorts Studio](https://github.com/joewebkid/shorts-studio) | Plan, animate, mix and review YouTube Shorts with a brand book per channel. |
 
 ## Tools and languages
 
